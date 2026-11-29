@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/rtBlack" android:fillViewport="true">
+    <LinearLayout android:id="@+id/rootLogin" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="56dp" android:text="RT PRO PANEL" android:textColor="@color/rtCrimson" android:textSize="30sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="VIP ACCESS" android:textColor="@color/rtCyan" android:textSize="12sp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="48dp" android:orientation="vertical" android:background="@drawable/bg_glass" android:padding="20dp">
+            <EditText android:id="@+id/etKey" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input" android:hint="XXXX-XXXX-XXXX-XXXX" android:textColorHint="@color/rtMuted" android:textColor="@color/rtText" android:inputType="textVisiblePassword"/>
+            <Button android:id="@+id/btnLogin" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:background="@drawable/bg_button_crimson" android:text="LOGIN" android:textColor="#FFFFFFFF"/>
+            <Button android:id="@+id/btnGetKey" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp" android:background="@drawable/bg_button_cyan" android:text="GET KEY" android:textColor="@color/rtCyan"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvMsg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:textColor="@color/rtMuted"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/rootPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp" android:visibility="gone">
+        <Button android:id="@+id/btnStartOverlay" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_button_crimson" android:text="START FLOATING PANEL" android:textColor="#FFFFFFFF"/>
+        <Button android:id="@+id/btnStopOverlay" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_button_cyan" android:text="STOP FLOATING PANEL" android:textColor="@color/rtCyan"/>
+        <Button android:id="@+id/btnLogout" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_button_cyan" android:text="LOGOUT" android:textColor="@color/rtCrimson"/>
+    </LinearLayout>
+</ScrollView>

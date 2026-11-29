@@ -1,0 +1,8 @@
+<resources>
+    <color name="rtBlack">#FF0A0A0C</color>
+    <color name="rtPanel">#CC141418</color>
+    <color name="rtCrimson">#FFDC143C</color>
+    <color name="rtCyan">#FF00E5FF</color>
+    <color name="rtText">#FFEDEDED</color>
+    <color name="rtMuted">#FF8A8A93</color>
+</resources>
